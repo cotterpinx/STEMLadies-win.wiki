@@ -9,4 +9,4 @@ Planned features
 
 
 
-[siteStructure]: 
+[siteStructure]: /cotterpinx/STEMLadies-win/wiki/Site-Structure
