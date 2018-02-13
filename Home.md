@@ -5,8 +5,9 @@ It will contain a simple card matching game using "trivia" facts about the Ladie
 
 [Site structure][siteStructure]  
 
-Planned features  
+[Planned features][plannedFeatures]  
 
 
 
-[siteStructure]: /cotterpinx/STEMLadies-win/wiki/Site-Structure
+[siteStructure]: /cotterpinx/STEMLadies-win/wiki/Site-Structure  
+[plannedFeatures]:/cotterpinx/STEMLadies-win/wiki/Planned-Features  
